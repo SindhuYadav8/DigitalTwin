@@ -1,0 +1,6 @@
+.env
+.gradio/
+__pycache__/
+*.pyc
+vector_db/
+digital_twin_db/
